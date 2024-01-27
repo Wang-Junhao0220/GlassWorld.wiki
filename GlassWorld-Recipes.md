@@ -6,11 +6,11 @@ Working **perfectly** on the **iPad**, **PojavLauncher**!
 
 # 2. Super Glass
 
-![Recipe of the Super Glass](https://imgur.com/4GBEYjU)
+![Recipe of the Super Glass](https://imgur.com/4GBEYjU.jpg)
 
 # 3. Soft Super Glass
 
-![Recipe of the Soft Super Glass](https://imgur.com/3wyUR0k)
+![Recipe of the Soft Super Glass](https://imgur.com/3wyUR0k.jpg)
 
 # 4. Super Sword
 
