@@ -14,8 +14,12 @@ Working **perfectly** on the **iPad**, **PojavLauncher**!
 
 # 4. Super Sword
 
+![Recipe of the Super Sword](https://i.imgur.com/Bf2Ta3s.jpg)
 
 # 5. Super Pickaxe
 
+![Recipe of the Super Pickaxe](https://i.imgur.com/BAupiN4.jpg)
 
 # 6. Super Apple
+
+![Recipe of the Super Apple](https://i.imgur.com/mSRO3Jp.jpg)
