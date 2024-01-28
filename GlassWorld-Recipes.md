@@ -12,7 +12,7 @@ Working **perfectly** on the **iPad**, **PojavLauncher**!
 
 ![Recipe of the Soft Super Glass](https://imgur.com/3wyUR0k.jpg)
 
-# 4. Super Sword
+# 4. Super Sword (Glass Sword)
 
 ![Recipe of the Super Sword](https://i.imgur.com/Bf2Ta3s.jpg)
 
